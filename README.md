@@ -12,9 +12,9 @@ Gyakorlati L1 Application Support / Helpdesk esettanulmány egy valós webes bej
 ## 2. L1-es diagnosztikai gondolkodásmód
 - **Mit NEM csinálok:** Nem indítok AD-jelszóresetet és nem kliensoldali hálózati hibát keresek, mert a kérés eljutott a célkiszolgálóhoz, és maga a szerver küldte vissza az 500-as hibaoldalt.
 - **Mit ellenőrzök L1-ként:**
-  I. Kliensoldali szűrők/sütik kizárása (pl. Brave Shields / inkognitó mód teszt).
-  II. Külső és belső elérhetőség, pontos HTTP státuszkód lekérdezése (`scripts/web-endpoint-check.ps1`).
-  III. Incidens kiterjedésének felmérése (egyedi munkamenet-hiba vagy több felhasználót érintő leállás).
+  1. Kliensoldali szűrők/sütik kizárása (pl. Brave Shields / inkognitó mód teszt).
+  2. Külső és belső elérhetőség, pontos HTTP státuszkód lekérdezése (`scripts/web-endpoint-check.ps1`).
+  3. Incidens kiterjedésének felmérése (egyedi munkamenet-hiba vagy több felhasználót érintő leállás).
 
 ## 3. Tartalom
 - `scripts/web-endpoint-check.ps1` – Gyors PowerShell HTTP státuszkód- és válaszidő-ellenőrző script.
